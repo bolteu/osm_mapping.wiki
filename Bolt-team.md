@@ -48,3 +48,4 @@ Below is a list of the team members supporting the mapping projects.
 |Bolt044| Active|
 |Bolt045| Active|
 |Bolt046| Active|
+|Bolt050| Active|
