@@ -1,27 +1,45 @@
 Bolt contributes to OSM by improving the map in various countries. 
 
 # Road Network Improvement Projects
-During 2020 we have worked on road network improvements in the following countries, and the work continues this year as well:-
+From 2020 we have worked on road network improvements in the following countries, and the work continues:-
 
 Armenia
 Azerbaijan
+Belgium
 Croatia
+Cyprus
+Czech Republic
+Ecuador
 Estonia
+France
 Georgia
+Germany
 Ghana
 Hungary
+Iraq
+Ireland
 Kazakhstan
 Latvia
+Lebanon
 Lithuania
+Malta
+Mexico
+Netherlands
 Nigeria
+Norway
+Paraguay
 Poland
 Portugal
 Romania
+Saudi Arabia
 Russia
 Slovakia
 South Africa
+Spain
 Sweden
 Tanzania
+Thailand
+Tunisia
 UK
 Uganda
 Ukraine
