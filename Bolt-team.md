@@ -2,9 +2,9 @@ Below is a list of the team members supporting the mapping projects.
 
 |User|Staus|
 |:---|:---|
-|Bolt001| Active| 
-|Bolt002| Active| 
-|Bolt003| Active|
+|Bolt001| Inactive| 
+|Bolt002| Inactive| 
+|Bolt003| Inactive|
 |Bolt004| Inactive|
 |Bolt005| Inactive|
 |Bolt006| Inactive|
