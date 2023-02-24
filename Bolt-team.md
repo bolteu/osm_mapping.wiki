@@ -23,7 +23,7 @@ Below is a list of the team members supporting the mapping projects.
 |Bolt019| Inactive|
 |Bolt020| Inactive|
 |Bolt021| Inactive|
-|Bolt022| Active|
+|Bolt022| Inactive|
 |Bolt023| Inactive|
 |Bolt024| Active|
 |Bolt025| Active|
