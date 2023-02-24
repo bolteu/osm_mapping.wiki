@@ -38,10 +38,10 @@ Below is a list of the team members supporting the mapping projects.
 |Bolt034| Active|
 |Bolt035| Active|
 |Bolt036| Active|
-|Bolt037| Active|
+|Bolt037| Inactive|
 |Bolt038| Inactive|
-|Bolt039| Active|
-|Bolt040| Active|
+|Bolt039| Inactive|
+|Bolt040| Inactive|
 |Bolt041| Inactive|
 |Bolt042| Inactive|
 |Bolt043| Active|
@@ -50,7 +50,7 @@ Below is a list of the team members supporting the mapping projects.
 |Bolt046| Active|
 |Bolt047| Inactive|
 |Bolt048| Active|
-|Bolt049| Active|
+|Bolt049| Inactive|
 |Bolt050| Active|
 |Bolt051| Active|
 |Bolt052| Active|
